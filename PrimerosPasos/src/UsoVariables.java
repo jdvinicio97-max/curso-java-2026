@@ -2,13 +2,11 @@ public class UsoVariables {
 
     public static void main(String[] args){
 
-        int edad = 15;
+        double num1=7;
 
-        edad += 10;
+        double num2=3;
 
-        edad = edad + 10;
-
-        System.out.println(edad);
+        System.out.println(num1%num2);
 
     }
 }
