@@ -2,12 +2,13 @@ public class UsoVariables {
 
     public static void main(String[] args){
 
-        var edad = 17; //Esto es inferencia de tipos
+        int edad = 15;
+
+        edad += 10;
+
+        edad = edad + 10;
 
         System.out.println(edad);
 
-        edad = 35;
-
-        System.out.println(edad);
     }
 }
