@@ -2,11 +2,13 @@ public class UsoVariables {
 
     public static void main(String[] args){
 
-        double num1=7;
+        int num1=5;
 
-        double num2=3;
+        int num2=2;
 
-        System.out.println(num1%num2);
+        double resultado=num1/num2;
+
+        System.out.println(resultado);
 
     }
 }
