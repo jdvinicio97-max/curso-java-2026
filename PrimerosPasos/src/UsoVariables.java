@@ -1,14 +1,12 @@
 public class UsoVariables {
 
-    public static void main(String[] args){
+    public static void main(String[] args) {
 
-        int operador1, operador2, resultado;
+        byte numero1 = 15;
 
-        operador1=7;
+        byte numero2 = 25;
 
-        operador2=9;
-
-        resultado=operador1+operador2;
+        byte resultado = (byte) (numero1 + numero2);
 
         System.out.println(resultado);
 
