@@ -2,11 +2,15 @@ public class UsoVariables {
 
     public static void main(String[] args){
 
-        int edad=19;
+        int operador1, operador2, resultado;
 
-        String nombre="Juan tiene ";
+        operador1=7;
 
-        System.out.println(nombre + edad + "años");
+        operador2=9;
+
+        resultado=operador1+operador2;
+
+        System.out.println(resultado);
 
     }
 }
