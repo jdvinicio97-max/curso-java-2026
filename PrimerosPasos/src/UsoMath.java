@@ -2,8 +2,8 @@ public class UsoMath {
 
     public static void main(String[] args){
 
-        double raiz=Math.sqrt(9);
+        int potencia=(int)Math.pow(25,321);
 
-        System.out.println(raiz);
+        System.out.println(potencia);
     }
 }
