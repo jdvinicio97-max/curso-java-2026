@@ -2,11 +2,11 @@ public class ManipulacionCadenas {
 
     public static void main(String[] args){
 
-        String frase = "Hoy es un estupendo día para aprender a programar en Java";
+        String alumno1="David";
 
-        String subcadena=frase.substring(4);
+        String alumno2="david";
 
-        System.out.println(subcadena);
+        System.out.println(alumno1.equals(alumno2));
     }
 
 
