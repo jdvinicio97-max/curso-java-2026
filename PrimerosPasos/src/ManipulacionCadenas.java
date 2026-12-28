@@ -2,11 +2,11 @@ public class ManipulacionCadenas {
 
     public static void main(String[] args){
 
-        String nombre = "Francisco";
+        String frase = "Hoy es un estupendo día para aprender a programar en Java";
 
-        System.out.println("Mi nombre tiene " + nombre.length() + "letras");
+        String subcadena=frase.substring(4, 6);
 
-        System.out.println("La última letra de mi nombre es" + nombre.charAt(nombre.length()-1));
+        System.out.println(subcadena);
     }
 
 
