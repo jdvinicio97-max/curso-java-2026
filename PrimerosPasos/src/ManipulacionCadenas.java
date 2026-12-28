@@ -4,9 +4,10 @@ public class ManipulacionCadenas {
 
         String nombre = "Juan";
 
-        int longitud = nombre.length();
+        System.out.println("Mi nombre tiene " + nombre.length() + "letras");
 
-        System.out.println(longitud);
+        System.out.println("La primera letra de mi nombre es" +
+                nombre.charAt(0));
     }
 
 
