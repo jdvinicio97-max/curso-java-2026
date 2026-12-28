@@ -1,15 +1,9 @@
-import java.math.BigInteger;
-
 public class UsoMath {
 
     public static void main(String[] args){
 
-        BigInteger base=BigInteger.valueOf(25);
+        double aleatorio=Math.random();
 
-        int exponente=321;
-
-        BigInteger potencia=base.pow(exponente);
-
-        System.out.println(potencia);
+        System.out.println(aleatorio);
     }
 }
