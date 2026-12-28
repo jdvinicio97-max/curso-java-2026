@@ -2,8 +2,8 @@ public class UsoMath {
 
     public static void main(String[] args){
 
-        int aleatorio=Math.round((float)(Math.random()*100));
+        int absoluto=Math.abs(-45);
 
-        System.out.println(aleatorio);
+        System.out.println(absoluto);
     }
 }
