@@ -1,10 +1,19 @@
+import javax.swing.*;
+
 public class UsoFor {
 
     public static void  main(String[] args){
 
-        for(int i=0;i<10;i++){
+        String mail= JOptionPane.showInputDialog("Introduce email");
 
-            System.out.println("Jofre");
+        boolean arroba=false;
+
+        for (int i=0;i<mail.length();i++){
+
+            if(mail.charAt(i)=='@') arroba=true;
         }
+        if (arroba==true) System.out.println("Mail correcto");
+
+        else System.out.println("Mail incorrecto");
     }
 }
