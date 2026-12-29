@@ -6,13 +6,17 @@ public class UsoFor {
 
         String mail= JOptionPane.showInputDialog("Introduce email");
 
-        boolean arroba=false;
+        int arroba=0;
+
+        boolean punto=false;
 
         for (int i=0;i<mail.length();i++){
 
-            if(mail.charAt(i)=='@') arroba=true;
+            if(mail.charAt(i)=='@') arroba++;
+
+            if(mail.charAt(i)=='.') punto=true;
         }
-        if (arroba==true) System.out.println("Mail correcto");
+        if (arroba==1 && punto==true) System.out.println("Mail correcto");
 
         else System.out.println("Mail incorrecto");
     }
