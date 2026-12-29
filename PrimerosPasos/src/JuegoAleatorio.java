@@ -4,7 +4,7 @@ public class JuegoAleatorio {
 
     public static void main (String[] args){
 
-        int aleatorio=(int)(Math.random()*100)+1;
+        int aleatorio=(int)(Math.random()*100);
 
         Scanner entrada=new Scanner(System.in);
 
@@ -12,11 +12,11 @@ public class JuegoAleatorio {
 
         int numeroUsuario=0;
 
-        while (aleatorio!=numeroUsuario){
+        do {
 
             intentos++;
 
-            System.out.println("Introduce un número entre 1 y 100");
+            System.out.println("Introduce un número entre 0 y 99");
 
             numeroUsuario=entrada.nextInt();
 
@@ -25,8 +25,10 @@ public class JuegoAleatorio {
             else if(aleatorio<numeroUsuario) System.out.println("Más bajo");
                 
 
-        }
+        } while (aleatorio!=numeroUsuario);
 
         System.out.println("Correcto: Lo has adivinado en " + intentos + " intentos");
+
+        entrada.close();
     }
 }
