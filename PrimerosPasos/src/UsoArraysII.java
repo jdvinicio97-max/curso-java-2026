@@ -1,16 +1,15 @@
-import javax.swing.*;
 
 public class UsoArraysII {
 
     public static void main(String[] args){
 
-        String [] paises=new String[9];
+        int [] arraysAleatorios=new int [200];
 
-        for(int i=0; i<9; i++){
+        for(int i=0; i<arraysAleatorios.length; i++){
 
-            paises[i]= JOptionPane.showInputDialog("Introduce país");
+            arraysAleatorios[i]=(int)(Math.random()*100);
         }
 
-        for(String elemento:paises) System.out.println("País: " + elemento);
+        for(int elem:arraysAleatorios) System.out.println(elem + " ");
     }
 }
