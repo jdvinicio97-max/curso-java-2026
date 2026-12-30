@@ -2,9 +2,9 @@ public class UsoArraysIII {
 
     public  static void main(String[] args){
 
-        int [][] matrix=new int[4][5];
+        //int [][] matrix=new int[4][5];
 
-        matrix[0][0]=15;
+        /*matrix[0][0]=15;
         matrix[0][1]=21;
         matrix[0][2]=18;
         matrix[0][3]=9;
@@ -26,15 +26,32 @@ public class UsoArraysIII {
         matrix[3][1]=13;
         matrix[3][2]=29;
         matrix[3][3]=45;
-        matrix[3][4]=69;
+        matrix[3][4]=69;*/
 
-        for (int i=0; i<4; i++){
+        int [][] matrix={
+                {10,15,18,19,21},
+                {5,15,18,29,21},
+                {19,15,18,35,21},
+                {100,15,7,19,21},
+        };
+
+        /*for (int i=0; i<4; i++){
 
             for (int j=0; j<5;j++){
 
                 System.out.print(matrix[i][j]+" ");
             }
             System.out.println();
+        }*/
+
+        for (int [] fila:matrix){
+
+            System.out.println();
+
+            for (int z: fila){
+
+                System.out.print(z + " ");
+            }
         }
 
     }
